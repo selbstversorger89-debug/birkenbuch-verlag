@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birkenbuch Verlag · Krimis, die Sie selbst lösen</title>
+<meta name="description" content="Der Birkenbuch Verlag macht Krimi-Akten zum Mitermitteln: Beweisstücke, Verdächtige, Hörstücke per QR-Code und eine geheime Bonus-Nachricht. Reihe UNGELÖST.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#14171a);--ink:light-dark(#1d2a24,#ecebe4);--soft:light-dark(#5b675f,#a9b2aa);--band:light-dark(#1f3a30,#0d1a15);--bandink:#f4f2ea;--acc:light-dark(#b3261e,#ff7a6e);--line:light-dark(#dcd8cc,#2c3430);--card:light-dark(#ffffff,#1b2024)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+a{color:inherit}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(38px,6vw,56px)}h2{font-size:clamp(30px,4vw,42px)}h3{font-size:24px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.draft{background:var(--acc);color:#fff;text-align:center;font-size:14px;padding:6px 12px}
+header{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+header .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;min-height:60px}
+.logo{font-family:Georgia,"Times New Roman",serif;font-size:24px;text-decoration:none;display:flex;gap:10px;align-items:center}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{text-decoration:none;padding:10px 12px;border-radius:6px;font-weight:600;font-size:15px}
+nav a:hover,nav a:focus-visible{background:var(--line);outline:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding:56px 0}
+.hero p{font-size:19px;color:var(--soft);max-width:34em}
+.btn{display:inline-block;background:var(--band);color:var(--bandink);padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:700;margin-top:10px}
+.birch{width:100%;height:auto;max-height:420px}
+.band{background:var(--band);color:var(--bandink);padding:56px 0}
+.band p{color:#cfd8d1}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:24px}
+.book{background:#fff1;border:1px solid #fff3;border-radius:10px;padding:24px;display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px}
+.cover{aspect-ratio:2/3;border-radius:4px;background:#f4f2ea;color:#1d2a24;display:flex;flex-direction:column;justify-content:space-between;padding:10px;font-size:12px;font-weight:700;box-shadow:0 6px 18px #0006}
+.cover b{font-family:Georgia,"Times New Roman",serif;font-size:17px;font-weight:400;line-height:1.1}
+.cover i{color:#b3261e;font-style:normal;letter-spacing:.02em}
+.book ul{padding-left:1.1em;margin:.4em 0;color:#cfd8d1}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;background:#f4f2ea;color:#1d2a24;margin-bottom:8px}
+.tag.soon{background:transparent;color:#f4f2ea;border:1px solid #f4f2ea88}
+.link{color:#fff;font-weight:700}
+section{padding:56px 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:28px}
+.how{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px}
+.how div{flex:1 1 200px;border-top:3px solid var(--acc);padding-top:10px}
+.how b{display:block;font-size:18px}
+.blank{display:inline-block;min-width:12em;border-bottom:2px dashed var(--acc);color:var(--acc);font-weight:600;padding:0 4px}
+.imp{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px;max-width:760px}
+.imp dl{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:8px 16px;margin:0}
+.imp dt{font-weight:700}.imp dd{margin:0}
+.note{font-size:14px;color:var(--soft)}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:15px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);padding:32px 0}.birch{max-height:220px}.book{grid-template-columns:80px minmax(0,1fr)}.imp dl{grid-template-columns:minmax(0,1fr)}.imp dt{margin-top:8px}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="logo" href="#start" aria-label="Birkenbuch Verlag, zur Startseite">
+    <svg width="26" height="34" viewBox="0 0 26 34" aria-hidden="true"><rect x="6" y="0" width="14" height="34" rx="3" fill="#f4f2ea" stroke="currentColor" stroke-width="1.5"/><path d="M8 7h5M14 13h5M8 19h4M13 26h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    Birkenbuch Verlag
+  </a>
+  <nav aria-label="Hauptmenü"><a href="#krimis">Krimis</a><a href="#so">So funktioniert's</a><a href="#kontakt">Kontakt</a><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></nav>
+</div></header>
+
+<main>
+<div class="wrap hero" id="start">
+  <div>
+    <h1>Krimis, die Sie selbst lösen.</h1>
+    <p>Der Birkenbuch Verlag ist ein kleiner Verlag für Krimi-Akten und Rätselbücher. Jede Akte ist ein echter Fall zum Mitermitteln: Beweisstücke, Verdächtige, Hörstücke per QR-Code und eine geheime Bonus-Nachricht für alle, die den Fall knacken.</p>
+    <a class="btn" href="#krimis">Zu den Akten</a>
+  </div>
+  <svg class="birch" viewBox="0 0 400 420" role="img" aria-label="Zeichnung: drei Birkenstämme, davor eine aufgeschlagene Fallakte mit Lupe">
+    <rect width="400" height="420" rx="14" fill="#1f3a30"/>
+    <g fill="#f4f2ea">
+      <rect x="40" y="0" width="46" height="420"/><rect x="170" y="0" width="58" height="420"/><rect x="310" y="0" width="40" height="420"/>
+    </g>
+    <g stroke="#1d2a24" stroke-width="7" stroke-linecap="round">
+      <path d="M46 40h18M58 96h22M44 150h14M62 214h20M46 290h16M60 352h18"/>
+      <path d="M176 30h26M196 78h26M178 132h18M190 196h32M176 262h22M200 318h22M180 382h24"/>
+      <path d="M316 60h14M326 124h18M314 188h16M324 250h20M316 330h14"/>
+    </g>
+    <g transform="translate(70 250) rotate(-6)">
+      <rect width="230" height="140" rx="6" fill="#e9e3d2"/>
+      <rect x="10" y="10" width="100" height="120" fill="#fff"/><rect x="120" y="10" width="100" height="120" fill="#fff"/>
+      <path d="M22 30h70M22 46h60M22 62h72M132 30h70M132 46h50" stroke="#9aa39c" stroke-width="5" stroke-linecap="round"/>
+      <rect x="132" y="66" width="50" height="40" fill="#cfd8d1"/>
+      <text x="26" y="112" font-family="Georgia,serif" font-size="20" fill="#b3261e" transform="rotate(-8 60 105)">UNGELÖST</text>
+    </g>
+    <g transform="translate(268 318)"><circle r="30" fill="none" stroke="#b3261e" stroke-width="9"/><path d="M21 21l26 26" stroke="#b3261e" stroke-width="11" stroke-linecap="round"/></g>
+  </svg>
+</div>
+
+<div class="band" id="krimis"><div class="wrap">
+  <h2>Die Reihe UNGELÖST</h2>
+  <p>Jede Akte ist ein abgeschlossener Fall. Sie lesen nicht einfach mit, Sie ermitteln.</p>
+  <div class="books">
+    <article class="book">
+      <div class="cover"><i>UNGELÖST · Akte 01</i><b>Tod beim ersten Tanz</b><span>Birkenbuch</span></div>
+      <div>
+        <span class="tag">Erhältlich bei Amazon</span>
+        <h3>Akte 01: Tod beim ersten Tanz</h3>
+        <ul><li>52 Beweisstücke, 5 Verdächtige</li><li>Geheimschrift und 3 Bonusfälle</li><li>Hörstücke per QR-Code</li></ul>
+        <a class="link" href="https://www.amazon.de/dp/B0HXDRH8B2">Bei Amazon ansehen</a>
+      </div>
+    </article>
+    <article class="book">
+      <div class="cover"><i>UNGELÖST · Akte 02</i><b>Die letzte Vorstellung</b><span>Birkenbuch</span></div>
+      <div>
+        <span class="tag soon">In Vorbereitung</span>
+        <h3>Akte 02: Die letzte Vorstellung</h3>
+        <ul><li>Neuer Fall, neue Verdächtige</li><li>Hörstücke per QR-Code</li><li>Geheime Bonus-Nachricht für Gelöste</li></ul>
+        <span class="note" style="color:#cfd8d1">Erscheint demnächst.</span>
+      </div>
+    </article>
+  </div>
+</div></div>
+
+<section id="so"><div class="wrap">
+  <h2>So funktioniert eine Akte</h2>
+  <div class="how">
+    <div><b>1. Akte öffnen</b>Lesen Sie Berichte, Briefe, Fotos und Notizen wie ein echtes Ermittlungsteam.</div>
+    <div><b>2. Hörstücke abspielen</b>QR-Code mit dem Handy scannen und Aussagen, Sprachnachrichten und Anrufe anhören.</div>
+    <div><b>3. Fall lösen</b>Wer war es, wie und warum? Die Lösung steht am Ende der Akte.</div>
+    <div><b>4. Bonus freischalten</b>Wer richtig liegt, kommt an eine geheime Bonus-Nachricht.</div>
+  </div>
+</div></section>
+
+<section id="kontakt" style="padding-top:0"><div class="wrap cols">
+  <div>
+    <h2>Kontakt</h2>
+    <p>Fragen zu einer Akte, Presseanfragen oder Hinweise zu einem Druckfehler? Schreiben Sie uns.</p>
+    <p><b>E-Mail:</b> <a href="mailto:selbstversorger89@gmail.com">selbstversorger89@gmail.com</a></p>
+  </div>
+  <div>
+    <h2>Für Buchhandel und Presse</h2>
+    <p>Die Akten werden über Amazon gedruckt und verkauft.</p>
+  </div>
+</div></section>
+
+<section id="impressum" style="padding-top:0"><div class="wrap">
+  <h2>Impressum</h2>
+  <div class="imp">
+    <p class="note">Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG).</p>
+    <dl>
+      <dt>Verlag</dt><dd>Birkenbuch Verlag<br>ein Angebot des Einzelunternehmens von Maria Leiskau</dd>
+      <dt>Inhaberin</dt><dd>Maria Leiskau</dd>
+      <dt>Anschrift</dt><dd>Die Reihe 18<br>31737 Rinteln<br>Deutschland</dd>
+      <dt>E-Mail</dt><dd><a href="mailto:selbstversorger89@gmail.com">selbstversorger89@gmail.com</a></dd>
+      <dt>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</dt><dd>Maria Leiskau, Anschrift wie oben</dd>
+    </dl>
+  </div>
+</div></section>
+</main>
+
+<section id="datenschutz" style="padding-top:0"><div class="wrap">
+  <h2>Datenschutz</h2>
+  <div class="imp">
+    <p><b>Verantwortlich:</b> Maria Leiskau, Die Reihe 18, 31737 Rinteln, E-Mail siehe Impressum.</p>
+    <p><b>Keine Cookies, kein Tracking.</b> Diese Seite setzt keine Cookies, nutzt keine Analyse-Werkzeuge und lädt keine Schriften oder Inhalte von fremden Servern.</p>
+    <p><b>Hosting.</b> Die Seite liegt bei GitHub Pages (GitHub, Inc., USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie Ihre IP-Adresse, um die Seite auszuliefern und vor Angriffen zu schützen. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren, erreichbaren Webseite (Art. 6 Abs. 1 lit. f DSGVO). GitHub ist nach dem EU-US Data Privacy Framework zertifiziert. Mehr dazu in der Datenschutzerklärung von GitHub.</p>
+    <p><b>E-Mail.</b> Wenn Sie uns schreiben, nutzen wir Ihre Angaben nur, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b und f DSGVO), und löschen sie, wenn sie nicht mehr gebraucht werden und keine Aufbewahrungspflicht besteht.</p>
+    <p><b>Links zu Amazon.</b> Erst wenn Sie einen Amazon-Link anklicken, gelten die Datenschutzregeln von Amazon.</p>
+    <p><b>Ihre Rechte.</b> Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch sowie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, zum Beispiel bei der Landesbeauftragten für den Datenschutz Niedersachsen.</p>
+    <p class="note">Stand: Dezember 2026</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Birkenbuch Verlag</span>
+  <span><a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></span>
+</div></footer>
+</body>
+</html>
